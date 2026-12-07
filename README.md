@@ -16,6 +16,8 @@
 
 > 请使用 `$skill-installer` 从 `linnanwu111-dev/iphone-mirroring-control` 的 `skills/iphone-mirroring-control` 安装这个 Skill。
 
+如果安装时下载方式报证书错误，可以让 Codex 用安装器的 Git 模式（`--method git`）重试，无需关闭证书验证。
+
 安装完成后，在新一轮对话中说出目标，例如：
 
 > 使用 `$iphone-mirroring-control`，打开手机上的微信，帮我查看指定会话中的消息。
